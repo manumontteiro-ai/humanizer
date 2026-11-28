@@ -1,0 +1,17 @@
+{
+  "name": "balder",
+  "owner": {
+    "name": "balder"
+  },
+  "metadata": {
+    "description": "Plugins by balder."
+  },
+  "plugins": [
+    {
+      "name": "humanizer",
+      "source": "./",
+      "description": "Rewrite AI-sounding text so it reads like a person wrote it.",
+      "version": "0.1.0"
+    }
+  ]
+}

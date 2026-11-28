@@ -1,0 +1,12 @@
+{
+  "name": "humanizer",
+  "version": "0.1.0",
+  "description": "Rewrite AI-sounding text so it reads like a person wrote it: strips stock phrases, filler, hedging and formulaic structure while keeping the meaning and the author's voice.",
+  "author": {
+    "name": "balder"
+  },
+  "homepage": "https://github.com/balder/humanizer",
+  "repository": "https://github.com/balder/humanizer",
+  "license": "MIT",
+  "keywords": ["writing", "editing", "humanize", "style", "copywriting"]
+}
