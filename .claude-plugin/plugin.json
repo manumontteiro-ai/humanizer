@@ -5,8 +5,8 @@
   "author": {
     "name": "balder"
   },
-  "homepage": "https://github.com/balder/humanizer",
-  "repository": "https://github.com/balder/humanizer",
+  "homepage": "https://github.com/manumontteiro-ai/humanizer",
+  "repository": "https://github.com/manumontteiro-ai/humanizer",
   "license": "MIT",
   "keywords": ["writing", "editing", "humanize", "style", "copywriting"]
 }

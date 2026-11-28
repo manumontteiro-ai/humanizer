@@ -13,10 +13,10 @@ Works in any language, with extra checks for Portuguese.
 
 ## Install
 
-From GitHub (once this folder is pushed to `github.com/balder/humanizer`):
+From GitHub (once this folder is pushed to `github.com/manumontteiro-ai/humanizer`):
 
 ```
-/plugin marketplace add balder/humanizer
+/plugin marketplace add manumontteiro-ai/humanizer
 /plugin install humanizer@balder
 ```
 
